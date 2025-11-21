@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    app:cardElevation="6dp"
+    app:cardCornerRadius="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <!-- Nombre como título -->
+        <TextView
+            android:id="@+id/nombre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre de Empresa"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#1A237E"
+            android:layout_marginBottom="6dp" />
+
+
+        <!-- ID y Teléfono en una sola fila -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="6dp">
+
+            <TextView
+                android:id="@+id/id"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="ID: "
+                android:textColor="#424242" />
+
+            <TextView
+                android:id="@+id/telefono"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Tel: "
+                android:textColor="#424242" />
+
+        </LinearLayout>
+
+        <!-- Domicilio -->
+        <TextView
+            android:id="@+id/domicilio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Domicilio:"
+            android:textColor="#424242"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Observaciones -->
+        <TextView
+            android:id="@+id/observaciones"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Observaciones:"
+            android:textColor="#424242"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Contacto -->
+        <TextView
+            android:id="@+id/contacto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Contacto:"
+            android:textColor="#424242"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Abreviatura -->
+        <TextView
+            android:id="@+id/abreviatura"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Abreviatura:"
+            android:textStyle="italic"
+            android:textColor="#616161" />
+
+        <ImageView
+            android:id="@+id/btnOpciones"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="end"
+            android:src="@android:drawable/ic_menu_more"
+            android:padding="4dp"
+            android:contentDescription="Opciones" />
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
